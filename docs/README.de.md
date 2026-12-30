@@ -7,6 +7,7 @@
 [![crates.io downloads](https://img.shields.io/crates/d/spaced?style=social&logo=rust)](https://crates.io/crates/spaced)
 [![docs.rs](https://img.shields.io/docsrs/spaced?style=social&logo=docsdotrs)](https://docs.rs/spaced)
 [![CI](https://img.shields.io/github/actions/workflow/status/fernandodilland/spaced/ci.yml?style=social&logo=githubactions&label=CI)](https://github.com/fernandodilland/spaced/actions/workflows/ci.yml)
+[![Paper](https://img.shields.io/badge/paper-10.5281%2Fzenodo.25797695-blue?style=social&logo=doi)](https://doi.org/10.5281/zenodo.25797695)
 
 Mischt so, dass nie zwei gleiche Nachbarn entstehen, und jede gültige Reihenfolge ist gleich
 wahrscheinlich.
@@ -90,6 +91,13 @@ Würde es zu lange dauern, kommt `Error::TooLarge` zurück. Die Grenze liegt bei
 in 10 Gruppen oder 700 in 4 Gruppen, wenn zwei nebeneinander erlaubt sind. Knapp darunter dauerte
 eine Reihenfolge 2 bis 30 Sekunden. Am langsamsten waren die mit vielen Tausend kleinen und einigen
 wenigen großen Gruppen.
+
+## Artikel
+
+Die Beweise, eine Schranke für den Rundungsfehler und die Tests in größerem Umfang stehen in einem
+Preprint von [Fernando Dilland](https://orcid.org/0009-0009-4639-2082): ["Exact Uniform Sampling of Multiset Permutations with Bounded Runs"](https://doi.org/10.5281/zenodo.25797695), 2026 (auf Englisch).
+
+Um den Artikel oder dieses Crate zu zitieren, verwende [CITATION.cff](../CITATION.cff).
 
 ## Bevor du es verwendest
 

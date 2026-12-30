@@ -7,6 +7,7 @@
 [![crates.io downloads](https://img.shields.io/crates/d/spaced?style=social&logo=rust)](https://crates.io/crates/spaced)
 [![docs.rs](https://img.shields.io/docsrs/spaced?style=social&logo=docsdotrs)](https://docs.rs/spaced)
 [![CI](https://img.shields.io/github/actions/workflow/status/fernandodilland/spaced/ci.yml?style=social&logo=githubactions&label=CI)](https://github.com/fernandodilland/spaced/actions/workflows/ci.yml)
+[![Paper](https://img.shields.io/badge/paper-10.5281%2Fzenodo.25797695-blue?style=social&logo=doi)](https://doi.org/10.5281/zenodo.25797695)
 
 打乱顺序，同时不让同组的元素相邻，而且每一种符合要求的排列出现的概率都相同。
 
@@ -69,6 +70,12 @@ match Shuffle::new().shuffle(&mut songs, artist, &mut rng) {
 | 700 | 4 | 2 | 2.2 s |
 
 如果耗时会太长，它会返回 `Error::TooLarge`。上限大约是 10 个组共 40,000 个元素；如果允许两个相连，则是 4 个组共 700 个。在略低于上限时，得到一个排列需要 2 到 30 秒。最慢的情况是有成千上万个小组，外加少数几个大组。
+
+## 论文
+
+证明、舍入误差的上界以及更大规模的测试，见 [Fernando Dilland](https://orcid.org/0009-0009-4639-2082) 的预印本 ["Exact Uniform Sampling of Multiset Permutations with Bounded Runs"](https://doi.org/10.5281/zenodo.25797695)（2026 年，英文）。
+
+引用论文或这个 crate 时，请使用 [CITATION.cff](../CITATION.cff)。
 
 ## 使用之前
 

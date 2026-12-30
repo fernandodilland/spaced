@@ -7,6 +7,7 @@
 [![crates.io downloads](https://img.shields.io/crates/d/spaced?style=social&logo=rust)](https://crates.io/crates/spaced)
 [![docs.rs](https://img.shields.io/docsrs/spaced?style=social&logo=docsdotrs)](https://docs.rs/spaced)
 [![CI](https://img.shields.io/github/actions/workflow/status/fernandodilland/spaced/ci.yml?style=social&logo=githubactions&label=CI)](https://github.com/fernandodilland/spaced/actions/workflows/ci.yml)
+[![Paper](https://img.shields.io/badge/paper-10.5281%2Fzenodo.25797695-blue?style=social&logo=doi)](https://doi.org/10.5281/zenodo.25797695)
 
 Baraja sin dejar dos iguales juntos, y cada orden que cumple tiene la misma probabilidad.
 
@@ -85,6 +86,13 @@ son las mismas.
 Si va a tardar demasiado, devuelve `Error::TooLarge`. El límite está cerca de 40,000 elementos en 10
 grupos, o 700 en 4 grupos si puede haber dos juntos. Justo antes del límite, un orden tomó de 2 a 30
 segundos. Los más lentos tenían muchos miles de grupos chicos y unos pocos grandes.
+
+## Artículo
+
+Las demostraciones, un límite para el error de redondeo y las pruebas a mayor escala están en un
+preprint de [Fernando Dilland](https://orcid.org/0009-0009-4639-2082): ["Exact Uniform Sampling of Multiset Permutations with Bounded Runs"](https://doi.org/10.5281/zenodo.25797695), 2026 (en inglés).
+
+Para citar el artículo o esta librería, usa [CITATION.cff](../CITATION.cff).
 
 ## Antes de usarla
 

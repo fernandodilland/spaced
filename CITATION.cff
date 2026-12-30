@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: If you use this software, please cite it as below.
+message: If you use this software, please cite both the article from preferred-citation and the software itself.
 title: spaced
 abstract: "Shuffles without two equal neighbors, and every valid order is equally likely"
 type: software
@@ -7,7 +7,24 @@ authors:
   - given-names: Fernando
     family-names: Dilland
     website: https://fernandodilland.com
+    orcid: https://orcid.org/0009-0009-4639-2082
 repository-code: https://github.com/fernandodilland/spaced
 license: MIT
 version: 1.0.0
 date-released: "2026-12-29"
+preferred-citation:
+  type: generic
+  title: Exact Uniform Sampling of Multiset Permutations with Bounded Runs
+  authors:
+    - given-names: Fernando
+      family-names: Dilland
+      orcid: https://orcid.org/0009-0009-4639-2082
+  doi: 10.5281/zenodo.25797695
+  url: https://zenodo.org/records/25797695
+  year: 2026
+  month: 12
+  date-published: "2026-12-30"
+  publisher:
+    name: Zenodo
+  status: preprint
+  license: CC-BY-4.0

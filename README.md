@@ -7,6 +7,7 @@
 [![crates.io downloads](https://img.shields.io/crates/d/spaced?style=social&logo=rust)](https://crates.io/crates/spaced)
 [![docs.rs](https://img.shields.io/docsrs/spaced?style=social&logo=docsdotrs)](https://docs.rs/spaced)
 [![CI](https://img.shields.io/github/actions/workflow/status/fernandodilland/spaced/ci.yml?style=social&logo=githubactions&label=CI)](https://github.com/fernandodilland/spaced/actions/workflows/ci.yml)
+[![Paper](https://img.shields.io/badge/paper-10.5281%2Fzenodo.25797695-blue?style=social&logo=doi)](https://doi.org/10.5281/zenodo.25797695)
 
 Shuffles without two equal neighbors, and every order that is valid is equally likely.
 
@@ -85,6 +86,13 @@ chances are the same.
 If it would take too long, it returns `Error::TooLarge`. The limit is near 40,000 items in 10 groups,
 or 700 in 4 groups if two can be together. Just below it, an order took from 2 to 30 seconds. The
 slowest ones had many thousands of small groups and a few large ones.
+
+## Paper
+
+The proofs, a bound on the rounding error and the tests at a larger scale are in a preprint by
+[Fernando Dilland](https://orcid.org/0009-0009-4639-2082): ["Exact Uniform Sampling of Multiset Permutations with Bounded Runs"](https://doi.org/10.5281/zenodo.25797695), 2026.
+
+To cite the paper or this crate, use [CITATION.cff](CITATION.cff).
 
 ## Before you use it
 

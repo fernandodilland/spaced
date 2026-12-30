@@ -7,6 +7,7 @@
 [![crates.io downloads](https://img.shields.io/crates/d/spaced?style=social&logo=rust)](https://crates.io/crates/spaced)
 [![docs.rs](https://img.shields.io/docsrs/spaced?style=social&logo=docsdotrs)](https://docs.rs/spaced)
 [![CI](https://img.shields.io/github/actions/workflow/status/fernandodilland/spaced/ci.yml?style=social&logo=githubactions&label=CI)](https://github.com/fernandodilland/spaced/actions/workflows/ci.yml)
+[![Paper](https://img.shields.io/badge/paper-10.5281%2Fzenodo.25797695-blue?style=social&logo=doi)](https://doi.org/10.5281/zenodo.25797695)
 
 同じグループの要素が隣り合わないようにシャッフルします。条件を満たす並び順は、どれも同じ確率で選ばれます。
 
@@ -69,6 +70,12 @@ match Shuffle::new().shuffle(&mut songs, artist, &mut rng) {
 | 700 | 4 | 2 | 2.2 s |
 
 時間がかかりすぎる場合は `Error::TooLarge` を返します。限界の目安は、10 グループで約 40,000 個、二つまで続いてよい場合は 4 グループで約 700 個です。限界の直前では、一つの並び順を得るのに 2～30 秒かかりました。最も遅かったのは、数千を大きく超える小さなグループと、少数の大きなグループがある場合です。
+
+## 論文
+
+証明、丸め誤差の上限、より大規模なテストは、[Fernando Dilland](https://orcid.org/0009-0009-4639-2082) のプレプリント ["Exact Uniform Sampling of Multiset Permutations with Bounded Runs"](https://doi.org/10.5281/zenodo.25797695)（2026 年、英語）にまとめてあります。
+
+論文またはこのクレートを引用するときは、[CITATION.cff](../CITATION.cff) を使ってください。
 
 ## 使う前に
 

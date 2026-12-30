@@ -7,6 +7,7 @@
 [![crates.io downloads](https://img.shields.io/crates/d/spaced?style=social&logo=rust)](https://crates.io/crates/spaced)
 [![docs.rs](https://img.shields.io/docsrs/spaced?style=social&logo=docsdotrs)](https://docs.rs/spaced)
 [![CI](https://img.shields.io/github/actions/workflow/status/fernandodilland/spaced/ci.yml?style=social&logo=githubactions&label=CI)](https://github.com/fernandodilland/spaced/actions/workflows/ci.yml)
+[![Paper](https://img.shields.io/badge/paper-10.5281%2Fzenodo.25797695-blue?style=social&logo=doi)](https://doi.org/10.5281/zenodo.25797695)
 
 Mélange sans laisser deux voisins identiques, et tous les ordres valides ont la même probabilité.
 
@@ -87,6 +88,13 @@ Si cela devait prendre trop de temps, elle renvoie `Error::TooLarge`. La limite 
 éléments dans 10 groupes, ou de 700 dans 4 groupes si deux peuvent se suivre. Juste en dessous, un
 ordre a pris de 2 à 30 secondes. Les plus lents avaient de nombreux milliers de petits groupes et
 quelques grands.
+
+## Article
+
+Les démonstrations, une borne de l'erreur d'arrondi et les tests à plus grande échelle se trouvent
+dans une prépublication de [Fernando Dilland](https://orcid.org/0009-0009-4639-2082) : ["Exact Uniform Sampling of Multiset Permutations with Bounded Runs"](https://doi.org/10.5281/zenodo.25797695), 2026 (en anglais).
+
+Pour citer l'article ou ce crate, utilisez [CITATION.cff](../CITATION.cff).
 
 ## Avant de l'utiliser
 
